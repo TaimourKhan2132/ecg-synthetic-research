@@ -5,9 +5,9 @@
 **Does adding AI-generated ECG images to real training data improve arrhythmia classification on real patients?**
 
 *Towards Effective Synthetic ECG Augmentation: Comparing Diffusion Models and Physiological Simulation for Heart Disease Classification*<br/>
-Accepted at the **International Medical AI Conference, Dubai**, to be presented in October 2026.
+Accepted at **NEECON 2026, Dubai**, and soon to be presented.
 
-[![Paper](https://img.shields.io/badge/Paper-Accepted%20%C2%B7%20Medical%20AI%20Conf.%20Dubai%202026-2ea44f)](#citation)
+[![Paper](https://img.shields.io/badge/Paper-Accepted%20%C2%B7%20NEECON%202026%2C%20Dubai-2ea44f)](#citation)
 [![tests](https://github.com/TaimourKhan2132/ecg-synthetic-research/actions/workflows/tests.yml/badge.svg)](https://github.com/TaimourKhan2132/ecg-synthetic-research/actions/workflows/tests.yml)
 ![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-2.12%20cu130-EE4C2C?logo=pytorch&logoColor=white)
@@ -439,7 +439,7 @@ button uses [`CITATION.cff`](CITATION.cff). Proceedings details will be added on
                Physiological Simulation for Heart Disease Classification},
   author    = {Khan, Taimour and Chaudhary, Hamza and Nadeem, Waleed and Ijaz, Hashaam and
                Nawaz, Muhammad Wasim},
-  booktitle = {International Medical AI Conference},
+  booktitle = {NEECON 2026},
   address   = {Dubai},
   year      = {2026}
 }

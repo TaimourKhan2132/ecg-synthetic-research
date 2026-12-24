@@ -459,10 +459,16 @@ electrocardiography dataset." *Scientific Data* 7, 154 (2020).
     <td align="center"><b>Waleed Nadeem</b></td>
     <td align="center"><b>Hashaam Ijaz</b></td>
   </tr>
+  <tr>
+    <td align="center"><b>Muhammad Wasim Nawaz</b></td>
+    <td align="center"><b>Abigail Casten Copiaco</b></td>
+    <td align="center" colspan="2"><b>Muhammad Mahboob Ur Rahman</b></td>
+  </tr>
 </table>
 
 Supervised by **Muhammad Wasim Nawaz**, Department of Artificial Intelligence, University of
-Management and Technology (UMT), Lahore.
+Management and Technology (UMT), Lahore. Co-authors **Abigail Casten Copiaco** (University of Dubai)
+and **Muhammad Mahboob Ur Rahman** joined for the conference paper.
 
 ---
 

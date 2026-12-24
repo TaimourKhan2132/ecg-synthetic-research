@@ -4,10 +4,10 @@
 
 **Does adding AI-generated ECG images to real training data improve arrhythmia classification on real patients?**
 
-*Towards Effective Synthetic ECG Augmentation: Comparing Diffusion Models and Physiological Simulation for Heart Disease Classification*<br/>
-Accepted at **NEECON 2026, Dubai**, and soon to be presented.
+*Do AI-Generated ECG Images Help? A Controlled Study of Diffusion-Based Data Augmentation for Arrhythmia Classification*<br/>
+Presented at the **2026 International Near East Conference on Electrical & Energy Systems (NEECON)**, Dubai, on 22 October 2026. IEEE Xplore listing pending.
 
-[![Paper](https://img.shields.io/badge/Paper-Accepted%20%C2%B7%20NEECON%202026%2C%20Dubai-2ea44f)](#citation)
+[![Paper](https://img.shields.io/badge/Paper-Presented%20%C2%B7%20NEECON%202026%2C%20Dubai-2ea44f)](#citation)
 [![tests](https://github.com/TaimourKhan2132/ecg-synthetic-research/actions/workflows/tests.yml/badge.svg)](https://github.com/TaimourKhan2132/ecg-synthetic-research/actions/workflows/tests.yml)
 ![Python](https://img.shields.io/badge/Python-3.11-3776AB?logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-2.12%20cu130-EE4C2C?logo=pytorch&logoColor=white)
@@ -431,16 +431,16 @@ ecg-synthetic-research/
 ## Citation
 
 If you use this code or these results, please cite the paper. GitHub's *Cite this repository*
-button uses [`CITATION.cff`](CITATION.cff). Proceedings details will be added on publication.
+button uses [`CITATION.cff`](CITATION.cff). Page numbers and the DOI will be added once the paper is on IEEE Xplore.
 
 ```bibtex
 @inproceedings{khan2026synthetic_ecg,
-  title     = {Towards Effective Synthetic {ECG} Augmentation: Comparing Diffusion Models and
-               Physiological Simulation for Heart Disease Classification},
-  author    = {Khan, Taimour and Chaudhary, Hamza and Nadeem, Waleed and Ijaz, Hashaam and
-               Nawaz, Muhammad Wasim},
-  booktitle = {NEECON 2026},
-  address   = {Dubai},
+  title     = {Do {AI}-Generated {ECG} Images Help? {A} Controlled Study of Diffusion-Based Data
+               Augmentation for Arrhythmia Classification},
+  author    = {Khan, Taimour and Chaudhry, Hamza and Nadeem, Waleed and Ijaz, Hashaam and
+               Nawaz, Muhammad Wasim and Copiaco, Abigail Casten and Ur Rahman, Muhammad Mahboob},
+  booktitle = {2026 International Near East Conference on Electrical \& Energy Systems (NEECON)},
+  address   = {Dubai, UAE},
   year      = {2026}
 }
 ```

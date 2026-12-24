@@ -31,20 +31,27 @@ keywords:
   - explainable AI
 preferred-citation:
   type: conference-paper
-  title: "Towards Effective Synthetic ECG Augmentation: Comparing Diffusion Models and Physiological Simulation for Heart Disease Classification"
+  title: "Do AI-Generated ECG Images Help? A Controlled Study of Diffusion-Based Data Augmentation for Arrhythmia Classification"
   authors:
     - given-names: Taimour
       family-names: Khan
     - given-names: Hamza
-      family-names: Chaudhary
+      family-names: Chaudhry
     - given-names: Waleed
       family-names: Nadeem
     - given-names: Hashaam
       family-names: Ijaz
     - given-names: Muhammad Wasim
       family-names: Nawaz
-  collection-title: "NEECON 2026"
+    - given-names: Abigail Casten
+      family-names: Copiaco
+    - given-names: Muhammad Mahboob
+      family-names: Ur Rahman
+  collection-title: "2026 International Near East Conference on Electrical & Energy Systems (NEECON)"
   conference:
-    name: "NEECON 2026"
+    name: "2026 International Near East Conference on Electrical & Energy Systems (NEECON)"
     city: Dubai
+    country: AE
+    date-start: 2026-10-21
+    date-end: 2026-10-23
   year: 2026

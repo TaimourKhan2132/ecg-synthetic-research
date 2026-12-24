@@ -455,7 +455,7 @@ electrocardiography dataset." *Scientific Data* 7, 154 (2020).
 <table>
   <tr>
     <td align="center"><b>Taimour Khan</b></td>
-    <td align="center"><b>Hamza Chaudhary</b></td>
+    <td align="center"><b>Hamza Chaudhry</b></td>
     <td align="center"><b>Waleed Nadeem</b></td>
     <td align="center"><b>Hashaam Ijaz</b></td>
   </tr>
